@@ -1,0 +1,4 @@
+training_data,synthetic_images,v8s_map50,v8s_recall
+Real only,0,79.8,70.3
+Real + random selection,1000,82.4,75.1
+Real + MPEE selection,1000,83.3,76.6

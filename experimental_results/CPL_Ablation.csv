@@ -1,0 +1,4 @@
+configuration,fid,lpips,fidelity,harmony,semantics,mean_score
+Complete caption,44.15,0.281,3.52,2.65,4.12,3.43
+Trigger only,48.36,0.296,3.61,2.43,3.98,3.34
+CPL,38.87,0.257,4.14,3.87,4.22,4.08

@@ -1,0 +1,9 @@
+method,aircraft_fid,aircraft_lpips,kolektor_fid,kolektor_lpips
+Copy-Paste,75.21,0.312,82.35,0.345
+SD,56.56,0.298,71.03,0.331
+FLUX-dev,59.75,0.292,78.45,0.320
+SD+LoRA,50.20,0.272,67.38,0.301
+GPT-4o,41.93,0.263,58.21,0.294
+AnoStyler,53.38,0.274,70.03,0.306
+Anomagic,45.26,0.269,62.87,0.299
+Ours,38.87,0.257,54.14,0.286
